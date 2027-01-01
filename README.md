@@ -233,3 +233,9 @@ This system provides a comprehensive foundation for UN/UN Habitat SDG document m
 ## Contribution and license
 
 Issues and pull requests are welcome: please open an issue describing the proposed change before submitting substantive work. This project is released under the MIT License.
+
+## Research and validation evidence
+
+- [Evidence-led case study](docs/EVIDENCE_CASE_STUDY.md): Executed offline lexical baseline; live semantic retrieval and generation not evaluated.
+- [Reproducible experiment](docs/evidence_experiment.py) and [improvement register](docs/improvement_register.csv).
+- Results are bounded to the documented experiment; production impact is not claimed.
