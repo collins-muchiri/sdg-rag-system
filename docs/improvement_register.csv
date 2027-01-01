@@ -1,0 +1,4 @@
+id,indicator,baseline_date,baseline,proposed_target,next_action,status,commit_sha,retest_date,observed_retest,delta,reviewer,evidence_link
+"RAG-01","Hit@1 on answerable queries","2027-01-01","4/4 lexical reference","Report lexical vs vector on held-out corpus","Expand labelled queries","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"RAG-02","Unsupported query no-result","2027-01-01","1/1 lexical reference","Measure abstention and unsupported answers","Add hard negative questions","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
+"RAG-03","Citation correctness","2027-01-01","Not measured","Human review with evidence spans","Record source/chunk IDs and reviewer labels","Open","","","","","","docs/EVIDENCE_CASE_STUDY.md"
